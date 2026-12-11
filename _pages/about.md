@@ -7,7 +7,7 @@ author_profile: true
 
 # Junteng Liu
 
-I am a first-year PhD candidate in the [HKUST NLP Group](https://hkust.edu.hk/), supervised by [Professor Junxian He](https://github.com/FixSergeantHem/LJT-Homepage). I graduated from Shanghai Jiao Tong University (SJTU) in June 2024. Professor Junxian He also previously advised me during my undergraduate studies at SJTU.
+I am a first-year PhD candidate in the HKUST NLP Group, supervised by Professor Junxian He. I graduated from Shanghai Jiao Tong University (SJTU) in June 2024. Professor Junxian He also previously advised me during my undergraduate studies at SJTU.
 
 My research focuses on natural language processing and machine learning. My research interests include:
 
