@@ -45,6 +45,9 @@ See the [Publications]({{ site.baseurl }}/publications/) page for more details.
 
 - Natural Language Processing
 - Machine Learning
+- LLM Reasoning and Reinforcement Learning
+- Hallucination in Vision-Language Models (VLM)
+- LLM Truthfulness and Interpretability
 
 ## Honors & Awards
 
